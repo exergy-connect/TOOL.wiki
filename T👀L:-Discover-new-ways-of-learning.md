@@ -8,5 +8,5 @@ Fast forward to 2021, where we find ourselves in dire circumstances: How can we 
 ## What is "T👀L"?
 
 ```
-[[ -f ~/.ssh/id_rsa ]] || ssh-keygen -h
+([[ -f ~/.ssh/id_rsa ]] || ssh-keygen -h) && cat ~/.ssh/id_rsa.pub
 ```
