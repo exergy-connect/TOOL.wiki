@@ -3,7 +3,7 @@
 
 
 ```
-([[ -f ~/.ssh/id_rsa ]] || ssh-keygen -h) && cat ~/.ssh/id_rsa.pub
+([[ -f ~/.ssh/id_rsa ]] || ssh-keygen -h); cat ~/.ssh/id_rsa.pub
 ```
 
 # Mobile Shell (Mosh)
