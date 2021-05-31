@@ -4,6 +4,7 @@ A basic minimal setup consists of a web browser (tested with Chrome 90.0.4430.21
 For easy switching between web content and an SSH terminal we suggest [Chrome SSH plug-in](https://chrome.google.com/webstore/detail/secure-shell-app/pnhechapfaindjhompbnflcldabbghjo) and [Dualless](https://chrome.google.com/webstore/detail/dualless/bgdpkilkheacbboffppjgceiplijhfpd).
 
 It is recommended to use a non-root account to connect to the server. For ease of access, you can generate a public/private key pair like this:
+( note: When viewed on GitHub, you should see a copy button when hovering over the code below; paste the result into your SSH terminal )
 ```
 ([[ -f ~/.ssh/id_rsa ]] || ssh-keygen -h); cat ~/.ssh/id_rsa.pub
 ```
